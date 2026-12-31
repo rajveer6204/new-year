@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="g6" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14040e"/>
+      <stop offset="50%" stop-color="#7f1d1d"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <radialGradient id="glow6" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#e8b4b8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#e8b4b8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#g6)"/>
+  <circle cx="300" cy="285" r="220" fill="url(#glow6)"/>
+  <text x="300" y="275" text-anchor="middle" fill="#fdf2f4" font-family="Georgia, serif" font-size="28" font-style="italic">Our Journey</text>
+  <text x="300" y="315" text-anchor="middle" fill="#f5deb3" font-family="sans-serif" font-size="14" letter-spacing="3" opacity="0.88">ADD YOUR PHOTO HERE</text>
+</svg>

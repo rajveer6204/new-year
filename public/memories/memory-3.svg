@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0514"/>
+      <stop offset="55%" stop-color="#2e0a24"/>
+      <stop offset="100%" stop-color="#5b0d2c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#g3)"/>
+  <g fill="#f5deb3" opacity="0.9">
+    <circle cx="150" cy="130" r="2"/><circle cx="220" cy="170" r="3"/><circle cx="380" cy="115" r="2.5"/>
+    <circle cx="440" cy="180" r="2"/><circle cx="120" cy="270" r="2.5"/><circle cx="470" cy="310" r="3"/>
+    <circle cx="300" cy="110" r="2"/><circle cx="250" cy="420" r="2"/>
+  </g>
+  <path d="M335 160 A55 55 0 1 0 385 245 A44 44 0 1 1 335 160 Z" fill="#f5deb3" opacity="0.8"/>
+  <text x="300" y="305" text-anchor="middle" fill="#fdf2f4" font-family="Georgia, serif" font-size="28" font-style="italic">Midnight Stars</text>
+  <text x="300" y="345" text-anchor="middle" fill="#fda4af" font-family="sans-serif" font-size="14" letter-spacing="3" opacity="0.85">ADD YOUR PHOTO HERE</text>
+</svg>

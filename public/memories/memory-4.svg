@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4c0519"/>
+      <stop offset="50%" stop-color="#be185d"/>
+      <stop offset="100%" stop-color="#270615"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbcfe8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#fbcfe8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#g4)"/>
+  <circle cx="300" cy="290" r="210" fill="url(#glow4)"/>
+  <text x="300" y="275" text-anchor="middle" fill="#fff1f2" font-family="Georgia, serif" font-size="28" font-style="italic">Little Joys</text>
+  <text x="300" y="315" text-anchor="middle" fill="#f5deb3" font-family="sans-serif" font-size="14" letter-spacing="3" opacity="0.9">ADD YOUR PHOTO HERE</text>
+</svg>
